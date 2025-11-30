@@ -1,0 +1,189 @@
+pip 3 error -> Python 3.13.3
+Python unstall  not recommand 
+
+-------------------------------------
+How to install Python in Ubuntu Linux 
+
+sudo apt update
+suod apt upgrade
+
+=> install Open SSL
+module download ssl need link 
+@Linux Ubuntu ,pop os , Deb
+    sudo apt install libssl-dev openssl
+
+
+#MAC 
+    brew install openssl
+
+
+=> Python install
+
+
+./configure
+#cople and Install 
+make -j$(nproc)
+sudo make altinstall
+
+sudo ldconfig //optional -referch  share libaray cae
+
+
+
+=>Install pip3 
+    #Ubuntu
+    sudo apt install python3-pip -y  sudo pacman install python3-pip -y
+
+
+
+    pip3 --version    or python3 -m pip --version
+
+windown 
+pip3 --version , python3 -m pip --version
+
+
+#Upgrade 
+mac os 
+brew update
+brew upgrade
+
+
+-------------------------------------
+
+
+
+=> Install Virtual Enviroment
+#linux
+    sudo apt install python-myenv
+    sudo pacman -S install python3-myenv 
+ 
+    #linux /macOS
+    python3.11 -m venv myenv //you can use anyname  choose whateveve you want "myenv"
+  python3 -m venv myenv
+    #windown
+    
+
+
+
+    => for activate
+    #linux/macOS
+    source myenv/bin/activate               //activate
+   source venv/bin/activate     
+
+    #windown 
+    ./myenv/Script/activate              //activate
+
+
+
+    pip3 list 
+
+    deactivate                  //deactivate
+
+
+    pip3 lsit 
+    (myenv)
+
+----------------------------
+
+=> (Upgrade python version ) linux user 
+    (i) Remove Python Installlatioin folders
+        sudo rm -rf /usr/local/lib/python3.13
+        sudo rm /usr/local/bin/python3.13*
+
+
+
+    (ii) Python install 
+    weget 
+   ./configure
+#cople and Install 
+make -j$(nproc)
+sudo make altinstall
+
+sudo ldconfig //optional -referch  share libaray cae
+
+
+
+
+====
+ 
+pip install pillow
+
+
+
+
+
+
+
+--------------------------------------
+=> mysql module (9.4.0)
+
+https://pypi.org/project/mysql-connector-python/
+
+pip install mysql-connector-python
+--------------------------------------
+
+
+=> python dotevn (python-dotenv 1.2.1)
+
+https://pypi.org/project/python/dotevn/
+
+
+    
+    pip install python-dotenv
+
+pip3 list 
+
+create .env file
+
+
+(iii) Import
+
+----------------
+Telegram Bot  22.5 
+go to websit 
+pip install python-telegram-bot 
+pip3 list 
+
+
+ 
+ 
+
+--------------------------------------------------------------------------------------------------
+ Mongodb drivr (v22 .5)
+ https://www.mongodb.com/ > Resources > Mongodb Drivers >Python > PyMongo or "GET start with Mongodb Python "  > 
+
+ https://pypi.org/project/pymongo/
+ pip install pymongo
+
+user created 
+ 
+--------------------------------------------------------------------------------------------------
+
+=>Deply to server (render.com)
+
+    (i) Prepar your project
+        method 1 (munally)
+            crate requiermetns.text
+            activate > pip3 list >copy all dependencies andpaste to requirments.text
+
+
+        method 2 
+
+            we dont't to created 
+            
+            activate
+            
+             pip freeze requirments.text 
+
+
+--------------------------------------------------------------------------------------------------
+anyio==4.12.0
+asarPy==1.0.1
+certifi==2025.11.12
+dnspython==2.8.0
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.28.1
+idna==3.11
+pymongo==4.15.4
+python-dotenv==1.2.1
+python-telegram-bot==22.5
